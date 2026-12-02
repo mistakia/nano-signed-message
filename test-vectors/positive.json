@@ -756,6 +756,444 @@
       }
     },
     {
+      "description": "nano.community create_network_event_subscription, direct mode",
+      "signing_mode": "direct",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "create_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "representative_accounts": null,
+          "network_event_types": [
+            "representative_offline"
+          ],
+          "include_condition_ended_events": true,
+          "destinations": [
+            {
+              "delivery_channel": "webhook",
+              "webhook_url": "https://example.org/hooks/nano"
+            }
+          ]
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"create_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"destinations\":[{\"delivery_channel\":\"webhook\",\"webhook_url\":\"https://example.org/hooks/nano\"}],\"include_condition_ended_events\":true,\"network_event_types\":[\"representative_offline\"],\"representative_accounts\":null},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a226372656174655f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b2264657374696e6174696f6e73223a5b7b2264656c69766572795f6368616e6e656c223a22776562686f6f6b222c22776562686f6f6b5f75726c223a2268747470733a2f2f6578616d706c652e6f72672f686f6f6b732f6e616e6f227d5d2c22696e636c7564655f636f6e646974696f6e5f656e6465645f6576656e7473223a747275652c226e6574776f726b5f6576656e745f7479706573223a5b22726570726573656e7461746976655f6f66666c696e65225d2c22726570726573656e7461746976655f6163636f756e7473223a6e756c6c7d2c2276657273696f6e223a317d",
+      "message_digest": "f62600b07e41e89e8dd269a32095f2a20d353de47c2783efdbb7ad757e4b8802",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_3xj814r9wihamt8x6tf564cz7aif8nyyaz39ihqxqfxfgoz6q414hea1b6ky",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "9bccb408e8a8d284de4578389ade1160b1e7de7374f85aab7cde99c3783e1e7f"
+      },
+      "signature": "ffb8c4b3ab0240d2d5c49026387ee47f8b902a8ba4d09f6138bcc05e91b9af77e94389f76370f43b9c8cf5c32d78614c5af2c45b187f321da0ea0c27a5613707",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community create_network_event_subscription, block mode",
+      "signing_mode": "block",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "create_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "representative_accounts": null,
+          "network_event_types": [
+            "representative_offline"
+          ],
+          "include_condition_ended_events": true,
+          "destinations": [
+            {
+              "delivery_channel": "webhook",
+              "webhook_url": "https://example.org/hooks/nano"
+            }
+          ]
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"create_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"destinations\":[{\"delivery_channel\":\"webhook\",\"webhook_url\":\"https://example.org/hooks/nano\"}],\"include_condition_ended_events\":true,\"network_event_types\":[\"representative_offline\"],\"representative_accounts\":null},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a226372656174655f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b2264657374696e6174696f6e73223a5b7b2264656c69766572795f6368616e6e656c223a22776562686f6f6b222c22776562686f6f6b5f75726c223a2268747470733a2f2f6578616d706c652e6f72672f686f6f6b732f6e616e6f227d5d2c22696e636c7564655f636f6e646974696f6e5f656e6465645f6576656e7473223a747275652c226e6574776f726b5f6576656e745f7479706573223a5b22726570726573656e7461746976655f6f66666c696e65225d2c22726570726573656e7461746976655f6163636f756e7473223a6e756c6c7d2c2276657273696f6e223a317d",
+      "message_digest": "f62600b07e41e89e8dd269a32095f2a20d353de47c2783efdbb7ad757e4b8802",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_3xj814r9wihamt8x6tf564cz7aif8nyyaz39ihqxqfxfgoz6q414hea1b6ky",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "9bccb408e8a8d284de4578389ade1160b1e7de7374f85aab7cde99c3783e1e7f"
+      },
+      "signature": "c3999f7d8972896cc3ad0ac40fb0cfc0629465efc1cd5405987ae79adab1eca73fc6bb9193b460ed63f21796db419ec8e4bfe17a52ddc7afbbb31f7d7bab9500",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community update_network_event_subscription, direct mode",
+      "signing_mode": "direct",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "update_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "network_event_subscription_id": "0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f",
+          "subscription_status": "paused"
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"update_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"network_event_subscription_id\":\"0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f\",\"subscription_status\":\"paused\"},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a227570646174655f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b226e6574776f726b5f6576656e745f737562736372697074696f6e5f6964223a2230623666336331652d356432612d346637622d396338652d316132623363346435653666222c22737562736372697074696f6e5f737461747573223a22706175736564227d2c2276657273696f6e223a317d",
+      "message_digest": "ea793ea84def1221242ebb87fe0c821a247ca668dfb82459f528f83eea4d54cc",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_3tms9tn6uurk66k4xgw9zr8a68j6hkm8jqxr6jezcc9r9uo6to8exdxukc4h",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "501d68588cfb0eb2198b28e09c38736e9c7f783cc3f479390c494e862221a4ac"
+      },
+      "signature": "d2c4fc81566242d8b3621b1372b23b4c7f7962f910a8a3ea8bece7a9175870cf0bca5b7f709d130b295b66bb793a9b31ad38d3c368619bba9bc96e9608bfb508",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community update_network_event_subscription, block mode",
+      "signing_mode": "block",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "update_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "network_event_subscription_id": "0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f",
+          "subscription_status": "paused"
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"update_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"network_event_subscription_id\":\"0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f\",\"subscription_status\":\"paused\"},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a227570646174655f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b226e6574776f726b5f6576656e745f737562736372697074696f6e5f6964223a2230623666336331652d356432612d346637622d396338652d316132623363346435653666222c22737562736372697074696f6e5f737461747573223a22706175736564227d2c2276657273696f6e223a317d",
+      "message_digest": "ea793ea84def1221242ebb87fe0c821a247ca668dfb82459f528f83eea4d54cc",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_3tms9tn6uurk66k4xgw9zr8a68j6hkm8jqxr6jezcc9r9uo6to8exdxukc4h",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "501d68588cfb0eb2198b28e09c38736e9c7f783cc3f479390c494e862221a4ac"
+      },
+      "signature": "6936df65f5669d6e95f918335f673520d619fb6338c118f35156fa2200e96c393df5c901ac5c10649b27bc8afd95e019db44a686cb7c540033b6cb36a0f94b02",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community delete_network_event_subscription, direct mode",
+      "signing_mode": "direct",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "delete_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "network_event_subscription_id": "0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f"
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"delete_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"network_event_subscription_id\":\"0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f\"},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a2264656c6574655f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b226e6574776f726b5f6576656e745f737562736372697074696f6e5f6964223a2230623666336331652d356432612d346637622d396338652d316132623363346435653666227d2c2276657273696f6e223a317d",
+      "message_digest": "1d142dc5a4bc52c3599812ccfab2664794805ade2a84a822011e2cbf48fdabb5",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_19an7q4tbh4krfesi6pezcs8ejwni3ffwcn6o1j149jeqx6hucxon9wz1r3s",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "4ad93b76c1672acf7ccf81d494ae33b00a617a9899868c9e0b6452871f5f52f4"
+      },
+      "signature": "a2347ae6b4b2deacc0111f3defb155b47749df5bf07e6c2298c9bcb2a97b32bbe47b547ce1083d155630f5fd771989e14e3e414f1d502cc0ce76dd7557c09003",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community delete_network_event_subscription, block mode",
+      "signing_mode": "block",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "delete_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "network_event_subscription_id": "0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f"
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"delete_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"network_event_subscription_id\":\"0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f\"},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a2264656c6574655f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b226e6574776f726b5f6576656e745f737562736372697074696f6e5f6964223a2230623666336331652d356432612d346637622d396338652d316132623363346435653666227d2c2276657273696f6e223a317d",
+      "message_digest": "1d142dc5a4bc52c3599812ccfab2664794805ade2a84a822011e2cbf48fdabb5",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_19an7q4tbh4krfesi6pezcs8ejwni3ffwcn6o1j149jeqx6hucxon9wz1r3s",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "4ad93b76c1672acf7ccf81d494ae33b00a617a9899868c9e0b6452871f5f52f4"
+      },
+      "signature": "c999041755aaf68fbc13aef6b4b776d48e27477275d9465a03f85bcd80f787451ecb47353cfb09727a787c4e25f002cc237efa5a8fcb254c3daddd302584e601",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community list_network_event_subscriptions, direct mode",
+      "signing_mode": "direct",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "list_network_event_subscriptions",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {},
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"list_network_event_subscriptions\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a226c6973745f6e6574776f726b5f6576656e745f737562736372697074696f6e73222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b7d2c2276657273696f6e223a317d",
+      "message_digest": "7b74508b5088caf0b53a1403958f062d6cf438c842f014ee7d91e409a124a00c",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_1yunc47o348cy4tmn715kp9ieddeyiweiiqi4mq9u6h638ikba1e4uqswfr6",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "cbb1b178fbe25d84f3d4c33d73ac400b3afc6fd94b5e3c03412c98213c1e4b99"
+      },
+      "signature": "d82013cb14af6c3ea9f6c69dfd452e2916996725b5f9761a01688a81085dbfd8917f643d30758c68494f9cd26154f94afb27bd42c0576be0c095bbc81a0c8c00",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community list_network_event_subscriptions, block mode",
+      "signing_mode": "block",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "list_network_event_subscriptions",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {},
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"list_network_event_subscriptions\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a226c6973745f6e6574776f726b5f6576656e745f737562736372697074696f6e73222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b7d2c2276657273696f6e223a317d",
+      "message_digest": "7b74508b5088caf0b53a1403958f062d6cf438c842f014ee7d91e409a124a00c",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_1yunc47o348cy4tmn715kp9ieddeyiweiiqi4mq9u6h638ikba1e4uqswfr6",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "cbb1b178fbe25d84f3d4c33d73ac400b3afc6fd94b5e3c03412c98213c1e4b99"
+      },
+      "signature": "52dc5376a360c895b19e57fb788a56aa146b023518492beccf7a5480afbed66442cb0d1772af9a3ce0d4207d313148c09c083dd4bd86eda6212af0b28aca8701",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community claim_network_event_subscription, direct mode",
+      "signing_mode": "direct",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "claim_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "network_event_subscription_id": "0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f"
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"claim_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"network_event_subscription_id\":\"0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f\"},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a22636c61696d5f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b226e6574776f726b5f6576656e745f737562736372697074696f6e5f6964223a2230623666336331652d356432612d346637622d396338652d316132623363346435653666227d2c2276657273696f6e223a317d",
+      "message_digest": "1d388207b797c96e9279c37d2e8538fd5bcf736e5c378b79a6005d6ffa593dc7",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_19bria5uh7ybftb9miux7t4mjzcusxspwq3qjfwte14xfzx7khg9h6gnbzwc",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "b8f926ffdf46dd0eef87784cc96ebbe00fa18aaa2218d256b447c83f9e0e1438"
+      },
+      "signature": "0f392ebf163324a29eb238a5d278110462ec693cc812ceccb4134066087aa2ab894d40264c8db36d2664aeb889f9cb9f917b305622838d557ed5900a6629b50f",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
+      "description": "nano.community claim_network_event_subscription, block mode",
+      "signing_mode": "block",
+      "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",
+      "public_key": "c008b814a7d269a1fa3c6528b19201a24d797912db9996ff02a1ff356e45552b",
+      "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+      "payload": {
+        "version": 1,
+        "domain": "nano.community",
+        "action": "claim_network_event_subscription",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "issued_at": 1760054400,
+        "parameters": {
+          "network_event_subscription_id": "0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f"
+        },
+        "nonce": "6e616e6f2d7369676e65642d6d736721"
+      },
+      "message": "{\"account\":\"nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7\",\"action\":\"claim_network_event_subscription\",\"domain\":\"nano.community\",\"issued_at\":1760054400,\"nonce\":\"6e616e6f2d7369676e65642d6d736721\",\"parameters\":{\"network_event_subscription_id\":\"0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f\"},\"version\":1}",
+      "signed_text": "4e616e6f205369676e6564204d6573736167653a0a7b226163636f756e74223a226e616e6f5f3369316171316363686e6d626e397835727362617038623135616b666837776a377077736b757a693761687a386f7136636f62643939643472336237222c22616374696f6e223a22636c61696d5f6e6574776f726b5f6576656e745f737562736372697074696f6e222c22646f6d61696e223a226e616e6f2e636f6d6d756e697479222c226973737565645f6174223a313736303035343430302c226e6f6e6365223a223665363136653666326437333639363736653635363432643664373336373231222c22706172616d6574657273223a7b226e6574776f726b5f6576656e745f737562736372697074696f6e5f6964223a2230623666336331652d356432612d346637622d396338652d316132623363346435653666227d2c2276657273696f6e223a317d",
+      "message_digest": "1d388207b797c96e9279c37d2e8538fd5bcf736e5c378b79a6005d6ffa593dc7",
+      "block_envelope": {
+        "type": "state",
+        "account": "nano_3i1aq1cchnmbn9x5rsbap8b15akfh7wj7pwskuzi7ahz8oq6cobd99d4r3b7",
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "representative": "nano_19bria5uh7ybftb9miux7t4mjzcusxspwq3qjfwte14xfzx7khg9h6gnbzwc",
+        "balance": "0",
+        "link": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "b8f926ffdf46dd0eef87784cc96ebbe00fa18aaa2218d256b447c83f9e0e1438"
+      },
+      "signature": "d03092c18ae2a1650b5827078b517ed583f82b0dc492db636245c2cb3dd9cc74868c2a9a76bad0501b65f722e961f14cf7252ce1740c1520b96736e865dcee0c",
+      "verify": {
+        "domain": "nano.community",
+        "actions": [
+          "create_network_event_subscription",
+          "update_network_event_subscription",
+          "delete_network_event_subscription",
+          "list_network_event_subscriptions",
+          "claim_network_event_subscription"
+        ],
+        "now": 1760054400
+      }
+    },
+    {
       "description": "base create_session, direct mode",
       "signing_mode": "direct",
       "private_key": "9f0e444c69f77a49bd0be89db92c38fe713e0963165cca12faf5712d7657120f",

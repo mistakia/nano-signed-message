@@ -256,6 +256,113 @@ const PROFILE_CASES = [
     })
   },
   {
+    name: 'nano.community create_network_event_subscription',
+    signer: A,
+    allowed_actions: [
+      'create_network_event_subscription',
+      'update_network_event_subscription',
+      'delete_network_event_subscription',
+      'list_network_event_subscriptions',
+      'claim_network_event_subscription'
+    ],
+    payload: base_payload({
+      domain: 'nano.community',
+      action: 'create_network_event_subscription',
+      signer: A,
+      nonce: NONCE,
+      parameters: {
+        representative_accounts: null,
+        network_event_types: ['representative_offline'],
+        include_condition_ended_events: true,
+        destinations: [
+          {
+            delivery_channel: 'webhook',
+            webhook_url: 'https://example.org/hooks/nano'
+          }
+        ]
+      }
+    })
+  },
+  {
+    name: 'nano.community update_network_event_subscription',
+    signer: A,
+    allowed_actions: [
+      'create_network_event_subscription',
+      'update_network_event_subscription',
+      'delete_network_event_subscription',
+      'list_network_event_subscriptions',
+      'claim_network_event_subscription'
+    ],
+    payload: base_payload({
+      domain: 'nano.community',
+      action: 'update_network_event_subscription',
+      signer: A,
+      nonce: NONCE,
+      parameters: {
+        network_event_subscription_id: '0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f',
+        subscription_status: 'paused'
+      }
+    })
+  },
+  {
+    name: 'nano.community delete_network_event_subscription',
+    signer: A,
+    allowed_actions: [
+      'create_network_event_subscription',
+      'update_network_event_subscription',
+      'delete_network_event_subscription',
+      'list_network_event_subscriptions',
+      'claim_network_event_subscription'
+    ],
+    payload: base_payload({
+      domain: 'nano.community',
+      action: 'delete_network_event_subscription',
+      signer: A,
+      nonce: NONCE,
+      parameters: {
+        network_event_subscription_id: '0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f'
+      }
+    })
+  },
+  {
+    name: 'nano.community list_network_event_subscriptions',
+    signer: A,
+    allowed_actions: [
+      'create_network_event_subscription',
+      'update_network_event_subscription',
+      'delete_network_event_subscription',
+      'list_network_event_subscriptions',
+      'claim_network_event_subscription'
+    ],
+    payload: base_payload({
+      domain: 'nano.community',
+      action: 'list_network_event_subscriptions',
+      signer: A,
+      nonce: NONCE,
+      parameters: {}
+    })
+  },
+  {
+    name: 'nano.community claim_network_event_subscription',
+    signer: A,
+    allowed_actions: [
+      'create_network_event_subscription',
+      'update_network_event_subscription',
+      'delete_network_event_subscription',
+      'list_network_event_subscriptions',
+      'claim_network_event_subscription'
+    ],
+    payload: base_payload({
+      domain: 'nano.community',
+      action: 'claim_network_event_subscription',
+      signer: A,
+      nonce: NONCE,
+      parameters: {
+        network_event_subscription_id: '0b6f3c1e-5d2a-4f7b-9c8e-1a2b3c4d5e6f'
+      }
+    })
+  },
+  {
     name: 'base create_session',
     signer: A,
     allowed_actions: ['create_session'],
