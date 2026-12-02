@@ -190,20 +190,25 @@ A profile states its policy. These rules apply to every profile.
 
 A profile is a `(domain, action)` pair with its parameters and verifier policy.
 
-| Domain                   | Action                    | Signed by                     | Parameters                                         | Policy                           |
-| ------------------------ | ------------------------- | ----------------------------- | -------------------------------------------------- | -------------------------------- |
-| `nano.community`         | `set_account_meta`        | the account or its linked key | `content`, `references`, `tags`                    | nonce required; 10-minute window |
-| `nano.community`         | `set_representative_meta` | the account or its linked key | `content`, `references`, `tags`                    | nonce required; 10-minute window |
-| `nano.community`         | `set_block_meta`          | the account or its linked key | `content`, `references`, `tags`                    | nonce required; 10-minute window |
-| `nano.community`         | `link_key`                | the account                   | `linked_public_key`                                | nonce required; 10-minute window |
-| `nano.community`         | `accept_link`             | the linked key                | `linked_account`                                   | nonce required; 10-minute window |
-| `nano.community`         | `revoke_key`              | the account or the linked key | `linked_public_key`                                | nonce required; 10-minute window |
-| `nano.community`         | `register_username`       | the account or key            | `username`                                         | nonce required; 10-minute window |
-| `nostr`                  | `bind_nostr_key`          | the account                   | none (`{}`); `statement` required                  | no nonce; no window              |
-| `nostr`                  | `pledge`                  | the account                   | `issue_event_id`, `amount_raw`, `nostr_public_key` | no nonce; no window              |
-| the base instance's host | `create_session`          | the user's wallet key         | none (`{}`)                                        | nonce required; 5-minute window  |
-| the base instance's host | `claim_invite`            | the claimant's new key        | `invite_id`                                        | nonce required; 5-minute window  |
-| the base instance's host | `claim_recovery`          | the claimant's new key        | `recovery_id`                                      | nonce required; 5-minute window  |
+| Domain                   | Action                              | Signed by                     | Parameters                                                                                                                  | Policy                                                   |
+| ------------------------ | ----------------------------------- | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| `nano.community`         | `set_account_meta`                  | the account or its linked key | `content`, `references`, `tags`                                                                                             | nonce required; 10-minute window                         |
+| `nano.community`         | `set_representative_meta`           | the account or its linked key | `content`, `references`, `tags`                                                                                             | nonce required; 10-minute window                         |
+| `nano.community`         | `set_block_meta`                    | the account or its linked key | `content`, `references`, `tags`                                                                                             | nonce required; 10-minute window                         |
+| `nano.community`         | `link_key`                          | the account                   | `linked_public_key`                                                                                                         | nonce required; 10-minute window                         |
+| `nano.community`         | `accept_link`                       | the linked key                | `linked_account`                                                                                                            | nonce required; 10-minute window                         |
+| `nano.community`         | `revoke_key`                        | the account or the linked key | `linked_public_key`                                                                                                         | nonce required; 10-minute window                         |
+| `nano.community`         | `register_username`                 | the account or key            | `username`                                                                                                                  | nonce required; 10-minute window                         |
+| `nano.community`         | `create_network_event_subscription` | the account or its linked key | `representative_accounts`, `network_event_types`, `include_condition_ended_events`, `contact_email_address`, `destinations` | nonce required; 10-minute window; digest kept 25 minutes |
+| `nano.community`         | `update_network_event_subscription` | the account or its linked key | `network_event_subscription_id` and any of the create fields, `subscription_status`, `pause_ends_at`                        | nonce required; 10-minute window; digest kept 25 minutes |
+| `nano.community`         | `delete_network_event_subscription` | the account or its linked key | `network_event_subscription_id`                                                                                             | nonce required; 10-minute window; digest kept 25 minutes |
+| `nano.community`         | `list_network_event_subscriptions`  | the account or its linked key | none (`{}`)                                                                                                                 | nonce required; 10-minute window; digest kept 25 minutes |
+| `nano.community`         | `claim_network_event_subscription`  | the account or its linked key | `network_event_subscription_id`                                                                                             | nonce required; 10-minute window; digest kept 25 minutes |
+| `nostr`                  | `bind_nostr_key`                    | the account                   | none (`{}`); `statement` required                                                                                           | no nonce; no window                                      |
+| `nostr`                  | `pledge`                            | the account                   | `issue_event_id`, `amount_raw`, `nostr_public_key`                                                                          | no nonce; no window                                      |
+| the base instance's host | `create_session`                    | the user's wallet key         | none (`{}`)                                                                                                                 | nonce required; 5-minute window                          |
+| the base instance's host | `claim_invite`                      | the claimant's new key        | `invite_id`                                                                                                                 | nonce required; 5-minute window                          |
+| the base instance's host | `claim_recovery`                    | the claimant's new key        | `recovery_id`                                                                                                               | nonce required; 5-minute window                          |
 
 ### nano.community
 
@@ -218,6 +223,8 @@ A profile is a `(domain, action)` pair with its parameters and verifier policy.
 - **Signing with a linked key.** `account` is the linked key's own `nano_` address. The verifier resolves the account it acts for from its record of links.
 - **`revoke_key`** takes `linked_public_key`, the key being revoked, and is accepted from that key or from the account it is linked to.
 - **`register_username`** takes `username`, the exact username being registered.
+- **Network event subscription actions** (`create_network_event_subscription`, `update_network_event_subscription`, `delete_network_event_subscription`, `list_network_event_subscriptions`, `claim_network_event_subscription`) manage the subscriptions owned by the account the signer acts for. The nano.community API documents the parameters. `claim_network_event_subscription` carries only the subscription id in the message, and the management token travels outside it in an HTTP header, so a client that echoes the message never shows the token.
+- **Digest retention.** The verifier records each accepted subscription message digest in the transaction of the action and refuses a repeat. It keeps a digest for 25 minutes, which is twice the 10-minute window plus a margin, so a replay inside the window is always refused.
 
 ### nostr
 
